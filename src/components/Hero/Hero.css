@@ -1,0 +1,130 @@
+/* Hero Section */
+.hero{
+  display:flex;
+
+  justify-content:space-between;
+
+  align-items:center;
+
+  padding:80px;
+
+  background:#f8f8f1;
+}
+
+/* Left Side */
+.hero-left{
+  width:50%;
+}
+
+/* User Box */
+.user-box{
+  display:flex;
+
+  align-items:center;
+
+  gap:15px;
+
+  margin-bottom:30px;
+}
+
+/* Counter Number */
+.user-box span{
+  color:#19b55b;
+
+  font-weight:700;
+}
+
+/* Heading */
+.hero h1{
+  font-size:70px;
+
+  line-height:1.2;
+
+  color:#08142d;
+}
+
+/* Green Text */
+.hero h1 span{
+  color:#19b55b;
+}
+
+/* Description */
+.hero-text{
+  margin-top:25px;
+
+  color:#666;
+
+  font-size:20px;
+
+  line-height:1.7;
+}
+
+/* Button */
+.hero-btn{
+  margin-top:30px;
+
+  padding:18px 40px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#18b45b;
+
+  color:white;
+
+  font-size:18px;
+
+  cursor:pointer;
+}
+
+/* Right Side */
+.hero-right{
+  width:50%;
+
+  text-align:center;
+}
+
+/* Image */
+.hero-right img{
+  width:100%;
+
+  max-width:600px;
+}
+/* Resume Preview Card */
+.resume-card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  max-width:500px;
+  margin:auto;
+}
+
+/* Profile Row */
+.profile-row{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-bottom:25px;
+}
+
+/* Fake Profile Image */
+.profile-circle{
+  width:70px;
+  height:70px;
+  border-radius:50%;
+  background:#d9d9d9;
+}
+
+/* Resume Lines */
+.line{
+  height:12px;
+  background:#e5e7eb;
+  border-radius:20px;
+  margin-bottom:15px;
+}
+
+.short{
+  width:70%;
+}

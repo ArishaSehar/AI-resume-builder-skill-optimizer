@@ -1,0 +1,182 @@
+/* ==========================
+   Full Page
+========================== */
+
+.dashboard {
+  min-height: 100vh;
+  background: #f5f6f8;
+}
+
+/* ==========================
+   Navbar
+========================== */
+
+.dashboard-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 80px;
+
+  background: white;
+
+  border-bottom: 1px solid #eee;
+}
+
+/* Logo */
+
+.dashboard-logo {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+.dashboard-logo span {
+  color: #22c55e;
+}
+
+/* User Area */
+
+.dashboard-user {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dashboard-user p {
+  font-size: 16px;
+}
+
+/* Logout */
+
+.logout-btn {
+  border: 1px solid #ddd;
+  background: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* ==========================
+   Main Section
+========================== */
+
+.dashboard-content {
+
+  /* Navbar ki height minus karke center */
+  min-height: calc(100vh - 90px);
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 30px;
+}
+
+/* ==========================
+   Cards
+========================== */
+
+.dashboard-card {
+  width: 220px;
+
+  height: 220px;
+
+  background: white;
+
+  border: 1px solid #eee;
+
+  border-radius: 12px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  gap: 20px;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ==========================
+   Icons
+========================== */
+
+.card-icon {
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  color: white;
+
+  font-size: 30px;
+}
+
+.blue {
+  background: linear-gradient(
+    135deg,
+    #7c83ff,
+    #5b6cff
+  );
+}
+
+.purple {
+  background: linear-gradient(
+    135deg,
+    #d28cff,
+    #a855f7
+  );
+}
+
+.dashboard-user {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.dashboard-user p {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.logout-btn {
+  min-width: 100px;
+  padding: 10px 25px;
+  border-radius: 25px;
+  border: 1px solid #ddd;
+  background: white;
+  color: black;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #22c55e;
+  color: white;
+  border-color: #22c55e;
+}

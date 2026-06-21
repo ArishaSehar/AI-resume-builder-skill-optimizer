@@ -1,0 +1,73 @@
+/* Main Features Section */
+.features{
+  padding:100px 80px;
+  background:#f8fafc;
+}
+
+/* Section Header */
+.features-header{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+/* Small Green Tag */
+.section-tag{
+  color:#18b45b;
+  font-weight:600;
+  letter-spacing:2px;
+}
+
+/* Heading */
+.features-header h2{
+  font-size:48px;
+  color:#08142d;
+  margin-top:15px;
+}
+
+/* Description */
+.features-header p{
+  color:#666;
+  margin-top:20px;
+  font-size:18px;
+}
+
+/* Grid Layout */
+.features-grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(250px,1fr));
+
+  gap:25px;
+}
+
+/* Individual Card */
+.feature-card{
+  background:white;
+
+  padding:30px;
+
+  border-radius:20px;
+
+  box-shadow:
+  0 5px 15px rgba(0,0,0,0.05);
+
+  transition:0.3s;
+}
+
+/* Hover Effect */
+.feature-card:hover{
+  transform:translateY(-8px);
+}
+
+/* Card Heading */
+.feature-card h3{
+  color:#08142d;
+  margin-bottom:15px;
+}
+
+/* Card Description */
+.feature-card p{
+  color:#666;
+  line-height:1.6;
+}
