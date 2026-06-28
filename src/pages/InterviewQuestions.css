@@ -1,0 +1,71 @@
+.interview-page {
+  min-height: 100vh;
+  background: #f5faf6;
+  padding: 40px;
+}
+
+.interview-card {
+  max-width: 1000px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow:
+    0 10px 30px
+    rgba(0,0,0,0.05);
+}
+
+.interview-card h1 {
+  color: #16a34a;
+  margin-bottom: 10px;
+}
+
+.interview-card p {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.question-box {
+  margin-bottom: 25px;
+}
+
+.question-box h3 {
+  margin-bottom: 10px;
+  color: #111827;
+}
+
+.question-box textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  resize: vertical;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  background:
+    linear-gradient(
+      135deg,
+      #22c55e,
+      #16a34a
+    );
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.score-box {
+  margin-top: 25px;
+  padding: 20px;
+  background: #dcfce7;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #15803d;
+}

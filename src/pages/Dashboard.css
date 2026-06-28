@@ -180,3 +180,14 @@
   color: white;
   border-color: #22c55e;
 }
+
+/* Upload Resume Card Color */
+
+.green {
+  background: linear-gradient(
+    135deg,
+    #34d399,
+    #22c55e
+  );
+}
+
