@@ -1,49 +1,106 @@
-// React Router Link
+// ======================================
+// Imports
+// ======================================
+
 import { Link } from "react-router-dom";
+import { useState } from "react";
+import { HiMenu, HiX } from "react-icons/hi";
+
 import "./Navbar.css";
 
-
-
-// CSS
-import "./Navbar.css";
+// ======================================
+// Navbar Component
+// ======================================
 
 function Navbar() {
+
+  // Mobile Menu State
+  const [menuOpen, setMenuOpen] = useState(false);
+
   return (
+
     <header className="navbar">
 
       {/* Logo */}
+
       <div className="logo">
         AI Resume Builder<span>.</span>
       </div>
 
-      {/* Navigation */}
-      <nav className="nav-links">
+      {/* Hamburger Icon */}
 
-      <a href="#hero">Home</a>
-<a href="#advantages">Perks</a>
-<a href="#features">Features</a>
+      <div
+        className="menu-icon"
+        onClick={() => setMenuOpen(!menuOpen)}
+      >
+        {
+          menuOpen
+            ? <HiX />
+            : <HiMenu />
+        }
+      </div>
+
+      {/* Navigation */}
+
+      <nav
+        className={`nav-links ${menuOpen ? "active" : ""}`}
+      >
+
+        <a
+          href="#hero"
+          onClick={() => setMenuOpen(false)}
+        >
+          Home
+        </a>
+
+        <a
+          href="#advantages"
+          onClick={() => setMenuOpen(false)}
+        >
+          Perks
+        </a>
+
+        <a
+          href="#features"
+          onClick={() => setMenuOpen(false)}
+        >
+          Features
+        </a>
 
       </nav>
 
-      <div className="nav-actions">
+      {/* Right Buttons */}
 
-        {/* Signup */}
-       <Link to="/signup">
-  <button className="start-btn">
-    Get Started →
-  </button>
-</Link>
+      <div
+        className={`nav-actions ${menuOpen ? "active" : ""}`}
+      >
 
-        {/* Login */}
-     <Link to="/login">
-  <button className="profile-btn">
-    👤
-  </button>
-</Link>
+        <Link
+          to="/signup"
+          onClick={() => setMenuOpen(false)}
+        >
+          <button className="start-btn">
+
+            Get Started →
+
+          </button>
+        </Link>
+
+        <Link
+          to="/login"
+          onClick={() => setMenuOpen(false)}
+        >
+          <button className="profile-btn">
+
+            👤
+
+          </button>
+        </Link>
 
       </div>
 
     </header>
+
   );
 }
 

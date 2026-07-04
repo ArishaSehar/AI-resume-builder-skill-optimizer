@@ -71,3 +71,176 @@
 
   cursor:pointer;
 }
+
+.navbar{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background:#fff;
+
+    backdrop-filter: blur(12px);
+
+    border-bottom:1px solid #ececec;
+
+    transition:.3s ease;
+}
+
+@media(max-width:992px){
+
+}
+/* ===========================
+Menu Icon
+=========================== */
+
+.menu-icon{
+
+display:none;
+
+font-size:34px;
+
+color:#18b45b;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+.menu-icon:hover{
+
+transform:rotate(90deg);
+
+}
+
+/* ===========================
+Tablet
+=========================== */
+
+@media(max-width:992px){
+
+.navbar{
+
+padding:18px 30px;
+
+}
+
+.logo{
+
+font-size:30px;
+
+}
+
+.nav-links{
+
+gap:30px;
+
+}
+
+}
+
+/* ===========================
+Mobile
+=========================== */
+
+@media(max-width:768px){
+
+.navbar{
+
+padding:18px 20px;
+
+position:relative;
+
+flex-wrap:wrap;
+
+}
+
+.menu-icon{
+
+display:block;
+
+}
+
+/* Navigation */
+
+.nav-links{
+
+display:none;
+
+width:100%;
+
+flex-direction:column;
+
+text-align:center;
+
+margin-top:25px;
+
+gap:20px;
+
+}
+
+.nav-links.active{
+
+display:flex;
+
+}
+
+/* Buttons */
+
+.nav-actions{
+
+display:none;
+
+width:100%;
+
+flex-direction:column;
+
+align-items:center;
+
+margin-top:20px;
+
+gap:15px;
+
+}
+
+.nav-actions.active{
+
+display:flex;
+
+}
+
+.start-btn{
+
+width:220px;
+
+}
+
+.profile-btn{
+
+width:50px;
+
+height:50px;
+
+}
+
+}
+
+/* ===========================
+Small Phones
+=========================== */
+
+@media(max-width:480px){
+
+.logo{
+
+font-size:24px;
+
+}
+
+.start-btn{
+
+width:100%;
+
+}
+
+}

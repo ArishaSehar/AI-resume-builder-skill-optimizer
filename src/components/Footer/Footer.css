@@ -11,6 +11,25 @@
   background:#08142d;
 
   color:white;
+
+  
+}
+
+.footer{
+
+padding:45px 8%;
+
+}
+.logout-btn{
+
+transition:.3s;
+
+}
+
+.logout-btn:hover{
+
+transform:translateY(-2px);
+
 }
 
 /* Resume Name */

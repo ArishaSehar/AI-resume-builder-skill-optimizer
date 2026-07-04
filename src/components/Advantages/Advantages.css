@@ -1,91 +1,231 @@
-/* Main Section */
+/* ===========================
+   Advantages Section
+=========================== */
+
 .advantages{
-  display:flex;
+    max-width:1300px;
+    margin:auto;
+    padding:100px 40px;
 
-  justify-content:space-between;
-
-  align-items:center;
-
-  padding:100px 80px;
-
-  background:white;
-
-  gap:60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:70px;
 }
 
-/* Left Side */
+/* LEFT */
+
 .advantages-left{
-  flex:1;
+    flex:1;
 }
 
-/* Small Tag */
 .section-tag{
-  color:#18b45b;
 
-  font-weight:600;
+    color:#18b85a;
 
-  letter-spacing:2px;
+    font-size:14px;
+
+    letter-spacing:4px;
+
+    font-weight:700;
+
+    text-transform:uppercase;
+
+    display:block;
+
+    margin-bottom:18px;
 }
 
-/* Heading */
 .advantages-left h2{
-  font-size:48px;
 
-  margin-top:15px;
+    font-size:55px;
 
-  color:#08142d;
+    line-height:1.15;
+
+    color:#071739;
+
+    margin-bottom:25px;
+
+    font-weight:800;
 }
 
-/* Description */
 .advantages-left p{
-  margin-top:20px;
 
-  color:#666;
+    color:#6d7685;
 
-  line-height:1.8;
+    font-size:20px;
 
-  font-size:18px;
+    line-height:1.8;
+
+    max-width:550px;
 }
 
-/* Right Side */
+/* RIGHT */
+
 .advantages-right{
-  flex:1;
 
-  display:flex;
+    flex:1;
 
-  flex-direction:column;
+    display:flex;
 
-  gap:25px;
+    flex-direction:column;
+
+    gap:28px;
 }
 
-/* Individual Card */
 .adv-card{
-  background:#f8fafc;
 
-  padding:30px;
+    display:flex;
 
-  border-radius:18px;
+    align-items:center;
 
-  border-left:5px solid #18b45b;
+    gap:25px;
 
-  transition:0.3s;
+    background:#fff;
+
+    padding:28px;
+
+    border-radius:22px;
+
+    border-left:5px solid #19c15f;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.06);
+
+    transition:.35s;
 }
 
-/* Hover Effect */
 .adv-card:hover{
-  transform:translateY(-5px);
+
+    transform:translateY(-8px);
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.12);
 }
 
-/* Card Heading */
+.icon-circle{
+
+    width:82px;
+
+    height:82px;
+
+    background:#eafaf1;
+
+    color:#18b85a;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    font-size:35px;
+
+    flex-shrink:0;
+}
+
 .adv-card h3{
-  color:#08142d;
 
-  margin-bottom:10px;
+    color:#08173d;
+
+    font-size:28px;
+
+    margin-bottom:10px;
 }
 
-/* Card Text */
 .adv-card p{
-  color:#666;
 
-  line-height:1.6;
+    color:#6b7385;
+
+    font-size:18px;
+
+    line-height:1.7;
+}
+
+/* =====================
+ Responsive
+===================== */
+
+@media(max-width:1000px){
+
+.advantages{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.advantages-left p{
+
+margin:auto;
+
+}
+
+.advantages-right{
+
+width:100%;
+
+}
+
+.adv-card{
+
+text-align:left;
+
+}
+
+}
+
+@media(max-width:700px){
+
+.advantages{
+
+padding:70px 20px;
+
+}
+
+.advantages-left h2{
+
+font-size:38px;
+
+}
+
+.advantages-left p{
+
+font-size:17px;
+
+}
+
+.adv-card{
+
+padding:20px;
+
+gap:18px;
+
+}
+
+.icon-circle{
+
+width:65px;
+
+height:65px;
+
+font-size:28px;
+
+}
+
+.adv-card h3{
+
+font-size:22px;
+
+}
+
+.adv-card p{
+
+font-size:15px;
+
+}
+
 }
